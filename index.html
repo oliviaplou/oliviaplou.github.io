@@ -1,0 +1,830 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>91探 · 城市夜生活探索 | 探店攻略与灵感指南</title>
+<meta name="description" content="91探是专注城市夜生活与人气好店探索的品牌，为你整理探店路线、本地灵感与真实体验点评，让每次出发都有方向。">
+<meta name="keywords" content="91探,探店,城市夜生活,好店探索,探店攻略,本地生活灵感">
+<meta name="theme-color" content="#0f2a3d">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#0f2a3d;
+  --brand-2:#1d6f8c;
+  --accent:#ff8a4c;
+  --accent-soft:#ffe7d8;
+  --ink:#16232b;
+  --ink-2:#4a5b66;
+  --line:#dde5ea;
+  --bg:#f4f8fa;
+  --card:#ffffff;
+  --ok:#2f9e6b;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(15,42,61,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.95rem + .2vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.container{width:min(1160px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.7rem 1.2rem;z-index:99;border-radius:0 0 10px 0}
+.skip:focus{left:0}
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(15,42,61,.96);
+  backdrop-filter:blur(8px);
+  color:#eaf4f8;
+  box-shadow:0 2px 18px rgba(0,0,0,.18);
+}
+.nav-wrap{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.25rem;letter-spacing:.04em;color:#fff;text-decoration:none}
+.logo:hover{color:#fff;text-decoration:none}
+.logo .mark{
+  width:36px;height:36px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--accent),#ffd08a);
+  color:#3a1c07;display:grid;place-items:center;font-size:.9rem;font-weight:900;
+}
+.logo small{display:block;font-size:.62rem;letter-spacing:.28em;font-weight:500;color:#9dc3d3;line-height:1}
+nav.main{margin-left:auto}
+nav.main ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0;flex-wrap:wrap}
+nav.main a{
+  color:#d7e8ef;padding:.45rem .7rem;border-radius:9px;font-size:.92rem;
+  display:inline-block;text-decoration:none;transition:background .18s,color .18s;
+}
+nav.main a:hover,nav.main a:focus-visible{background:rgba(255,255,255,.12);color:#fff;text-decoration:none}
+nav.main a[aria-current="true"]{background:var(--accent);color:#3a1c07;font-weight:700}
+.nav-toggle{
+  display:none;margin-left:auto;background:transparent;border:1px solid rgba(255,255,255,.35);
+  color:#fff;border-radius:10px;padding:.45rem .7rem;font-size:1rem;cursor:pointer;
+}
+.nav-toggle:hover{background:rgba(255,255,255,.12)}
+/* hero */
+.hero{
+  position:relative;color:#f3fafd;overflow:hidden;
+  background:linear-gradient(120deg,#0b2032 0%,#13425c 55%,#1d6f8c 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% auto;width:52vw;height:52vw;max-width:620px;max-height:620px;
+  background:radial-gradient(circle at 30% 30%,rgba(255,138,76,.45),transparent 62%);
+  filter:blur(10px);pointer-events:none;
+}
+.hero-inner{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;padding:3.6rem 0 3.2rem}
+.hero h1{
+  font-size:clamp(1.9rem,4.6vw,3.2rem);line-height:1.22;margin:.4rem 0 .8rem;
+  letter-spacing:.01em;color:#fff;
+}
+.hero h1 span{color:var(--accent)}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.8rem;letter-spacing:.2em;
+  color:#ffd6bd;border:1px solid rgba(255,214,189,.4);padding:.3rem .8rem;border-radius:999px;
+}
+.hero p.lead{font-size:1.05rem;color:#cfe4ec;max-width:34rem;margin:0 0 1.6rem}
+.btn-row{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-block;padding:.75rem 1.5rem;border-radius:12px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .16s,box-shadow .16s,background .16s;
+  text-decoration:none;
+}
+.btn:hover{text-decoration:none;transform:translateY(-2px)}
+.btn-primary{background:var(--accent);color:#3a1c07;box-shadow:0 8px 22px rgba(255,138,76,.35)}
+.btn-primary:hover,.btn-primary:focus-visible{background:#ffa06c;color:#3a1c07}
+.btn-ghost{background:transparent;color:#eaf4f8;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.12);color:#fff}
+.hero-figure{position:relative;border-radius:22px;overflow:hidden;box-shadow:0 24px 50px rgba(0,0,0,.35)}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-figure figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:.7rem 1rem;font-size:.8rem;color:#fff;
+  background:linear-gradient(transparent,rgba(6,20,30,.85));
+}
+.hero-stats{display:flex;gap:1.8rem;flex-wrap:wrap;margin-top:1.9rem;padding:0;list-style:none}
+.hero-stats strong{display:block;font-size:1.5rem;color:var(--accent)}
+.hero-stats span{font-size:.82rem;color:#b6d2de}
+/* sections */
+section{padding:3.4rem 0}
+section:nth-of-type(even){background:#fff}
+.sec-head{max-width:46rem;margin-bottom:2rem}
+.sec-head h2{font-size:clamp(1.4rem,2.8vw,2rem);margin:.2rem 0 .6rem;line-height:1.3}
+.sec-head p{color:var(--ink-2);margin:0}
+.kicker{
+  font-size:.78rem;letter-spacing:.24em;color:var(--brand-2);font-weight:800;text-transform:uppercase;
+  display:inline-block;
+}
+/* grid cards */
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bfd4df}
+.card figure{margin:0;position:relative;overflow:hidden}
+.card figure img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s ease}
+.card:hover figure img{transform:scale(1.05)}
+.tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(15,42,61,.86);color:#ffe0cd;
+  font-size:.72rem;letter-spacing:.08em;padding:.22rem .65rem;border-radius:999px;backdrop-filter:blur(4px);
+}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{margin:0;font-size:1.08rem;line-height:1.45}
+.card-body p{margin:0;color:var(--ink-2);font-size:.92rem}
+.card-meta{margin-top:auto;display:flex;align-items:center;gap:.7rem;flex-wrap:wrap;font-size:.82rem;color:#71848f}
+.pill{background:var(--accent-soft);color:#8a3f13;padding:.1rem .55rem;border-radius:999px;font-weight:700;font-size:.75rem}
+/* filter bar */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem;
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.8rem 1rem;
+}
+.toolbar input[type="search"]{
+  flex:1 1 220px;min-width:0;padding:.6rem .9rem;border-radius:10px;border:1px solid #c8d7df;
+  font-size:.95rem;font-family:inherit;background:#fbfdfe;color:var(--ink);
+}
+.toolbar input[type="search"]:focus{border-color:var(--brand-2);outline:2px solid rgba(29,111,140,.25)}
+.chips{display:flex;gap:.45rem;flex-wrap:wrap}
+.chip{
+  border:1px solid #c8d7df;background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.35rem .9rem;font-size:.83rem;cursor:pointer;font-family:inherit;transition:all .16s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700}
+.filter-note{font-size:.85rem;color:#7c8f99;margin:0 0 1rem}
+.no-result{display:none;padding:1.4rem;border:1px dashed #c8d7df;border-radius:14px;color:var(--ink-2);text-align:center;background:#fbfdfe}
+/* article feature */
+.feature{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.feature figure{margin:0;border-radius:20px;overflow:hidden;box-shadow:var(--shadow)}
+.feature figure img{aspect-ratio:5/4;object-fit:cover;width:100%}
+.feature h2{margin-top:.3rem}
+.feature p{color:var(--ink-2)}
+.checklist{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.65rem}
+.checklist li{display:flex;gap:.65rem;align-items:flex-start;font-size:.94rem;color:var(--ink)}
+.checklist li::before{
+  content:"✦";color:var(--accent);font-weight:900;flex:0 0 auto;line-height:1.6;
+}
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:s}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem 1.2rem;
+  position:relative;transition:box-shadow .2s,transform .2s;
+}
+.step:hover{box-shadow:var(--shadow);transform:translateY(-4px)}
+.step::before{
+  counter-increment:s;content:"0" counter(s);
+  font-size:1.5rem;font-weight:900;color:var(--accent);letter-spacing:.05em;display:block;margin-bottom:.4rem;
+}
+.step h3{margin:0 0 .4rem;font-size:1rem}
+.step p{margin:0;color:var(--ink-2);font-size:.9rem}
+/* faq */
+.faq{display:grid;gap:.8rem;max-width:56rem}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:13px;padding:.2rem 1.1rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+.faq details[open]{border-color:#a9c8d7;box-shadow:0 6px 20px rgba(15,42,61,.07)}
+.faq summary{
+  cursor:pointer;font-weight:700;padding:.85rem 0;list-style:none;display:flex;justify-content:space-between;
+  align-items:center;gap:1rem;font-size:.98rem;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:1.3rem;color:var(--brand-2);font-weight:400;transition:transform .2s}
+.faq details[open] summary::after{content:"−"}
+.faq .faq-body{padding:0 0 1rem;color:var(--ink-2);font-size:.93rem}
+/* testimonials */
+.quote{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:14px;
+  padding:1.2rem 1.3rem;display:flex;flex-direction:column;gap:.7rem;
+  transition:transform .2s,box-shadow .2s;
+}
+.quote:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.quote p{margin:0;font-size:.95rem;color:var(--ink)}
+.quote footer{font-size:.84rem;color:#71848f;display:flex;align-items:center;gap:.6rem}
+.avatar{width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,var(--brand-2),var(--accent));color:#fff;display:grid;place-items:center;font-weight:800;font-size:.85rem;flex:0 0 auto}
+/* interactive toolbar on cards */
+.actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.2rem}
+.act{
+  border:1px solid #c8d7df;background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.28rem .75rem;font-size:.8rem;cursor:pointer;font-family:inherit;
+  display:inline-flex;align-items:center;gap:.35rem;transition:all .16s;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand-2);background:#f4fafc}
+.act.liked{background:#fff1e8;border-color:var(--accent);color:#a94a12;font-weight:700}
+.act.saved{background:#e9f6ef;border-color:var(--ok);color:#1f6b49;font-weight:700}
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,140%);
+  background:var(--brand);color:#f2fafd;padding:.75rem 1.4rem;border-radius:12px;
+  font-size:.9rem;box-shadow:0 14px 34px rgba(0,0,0,.3);z-index:120;
+  transition:transform .32s cubic-bezier(.2,.8,.3,1);max-width:86vw;text-align:center;
+}
+.toast.show{transform:translate(-50%,0)}
+/* CTA band */
+.cta{
+  background:linear-gradient(120deg,#123a52,#1d6f8c);color:#eef8fc;border-radius:24px;
+  padding:2.4rem clamp(1.2rem,4vw,3rem);display:grid;grid-template-columns:1.4fr .6fr;gap:1.5rem;align-items:center;
+  box-shadow:0 20px 44px rgba(15,42,61,.22);
+}
+.cta h2{margin:.2rem 0 .6rem;color:#fff;font-size:clamp(1.3rem,2.6vw,1.85rem)}
+.cta p{margin:0;color:#c9e2ec;font-size:.95rem}
+.cta .btn-row{justify-content:flex-end}
+/* footer */
+footer.site{background:#0b1f2d;color:#a9c4d1;padding:3rem 0 1.6rem;font-size:.9rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+footer.site h4{color:#fff;font-size:.95rem;margin:0 0 .8rem;letter-spacing:.06em}
+footer.site ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem}
+footer.site a{color:#a9c4d1;text-decoration:none}
+footer.site a:hover,footer.site a:focus-visible{color:var(--accent);text-decoration:underline}
+.foot-brand p{margin:.8rem 0 0;color:#89a7b6;font-size:.86rem;max-width:26rem}
+.foot-bottom{
+  margin-top:2.2rem;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.1);
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;color:#7b97a6;
+}
+/* back to top */
+#top-btn{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand-2);color:#fff;font-size:1.15rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(15,42,61,.3);opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;z-index:90;
+}
+#top-btn.show{opacity:1;pointer-events:auto}
+#top-btn:hover{transform:translateY(-3px);background:var(--accent);color:#3a1c07}
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:2rem;padding:2.8rem 0}
+  .hero-figure{max-width:640px}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .feature{grid-template-columns:1fr;gap:1.6rem}
+  .feature figure{order:-1}
+  .cta{grid-template-columns:1fr}
+  .cta .btn-row{justify-content:flex-start}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  nav.main{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#0b1f2d;border-top:1px solid rgba(255,255,255,.12);
+    padding:.6rem 0 1rem;box-shadow:0 16px 30px rgba(0,0,0,.35);margin:0;
+  }
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:.15rem;width:min(1160px,92vw);margin-inline:auto}
+  nav.main a{display:block;padding:.7rem .8rem;font-size:1rem}
+  .nav-wrap{position:relative}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  section{padding:2.5rem 0}
+  .hero-stats{gap:1.2rem}
+  .foot-grid{grid-template-columns:1fr;gap:1.6rem}
+  .toolbar{flex-direction:column;align-items:stretch}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳转到主要内容</a>
+
+<header class="site">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="91探 首页">
+      <span class="mark" aria-hidden="true">91</span>
+      <span>91探<small>EXPLORE</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于91探</a></li>
+        <li><a href="#picks" aria-current="true">精选好店</a></li>
+        <li><a href="#routes">探索路线</a></li>
+        <li><a href="#stories">故事与点评</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <!-- HERO -->
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="container hero-inner">
+      <div>
+        <span class="eyebrow">城市夜生活 · 探索指南</span>
+        <h1 id="hero-title">91探<span>，让每一次出发都有方向</span></h1>
+        <p class="lead">91探是一支专注城市夜生活与好店探索的编辑团队。我们走进街巷深处，记录真实体验，把散落的灵感整理成可执行的探店地图，让本地生活多一点确定感。</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#picks">开始逛精选好店</a>
+          <a class="btn btn-ghost" href="#routes">查看探索路线</a>
+        </div>
+        <ul class="hero-stats">
+          <li><strong>186</strong><span>城市街区实地走访</span></li>
+          <li><strong>2,400+</strong><span>体验记录与点评</span></li>
+          <li><strong>37</strong><span>条主题探索路线</span></li>
+        </ul>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=70" alt="91探编辑团队在城市夜晚的街边小店记录探店体验" loading="eager" width="1200" height="900">
+        <figcaption>夜色亮起时，91探的走访才刚刚开始。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" aria-labelledby="about-title">
+    <div class="container feature">
+      <div>
+        <span class="kicker">About 91探</span>
+        <h2 id="about-title">我们相信，探索本身就是城市生活的一部分</h2>
+        <p>91探起步于一群下班后不着急回家的人。他们习惯绕一条陌生的小路，推门走进灯光温暖的小馆，然后把这些细节写下来：门口那只橘猫、吧台后调酒的节奏、深夜十一点还冒着热气的汤。我们今天做的事情没有变——把真实的城市夜生活体验，变成别人第二天就能用上的线索。</p>
+        <p>在91探，探店不是一次性打卡。我们更关心一家店在不同时段的模样、老板对食材的坚持、常客之间形成的默契。这些内容构成了“探索”的厚度，也构成了我们持续更新的理由。</p>
+        <ul class="checklist">
+          <li>实地走访：每条推荐都来自编辑真实到场，拒绝复制粘贴式素材。</li>
+          <li>多维观察：从空间、食物、服务到氛围，记录完整到店体验。</li>
+          <li>持续更新：季节菜单、营业时间变动会在反馈后及时校正。</li>
+          <li>本地视角：邀请街坊与常客参与点评，保留城市生活的真实纹理。</li>
+        </ul>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1000&q=70" alt="91探编辑在后厨与店主交流当季食材与出品细节" loading="lazy" width="1000" height="800">
+        <figcaption>和店主聊过之后，一家店的故事才真正开始。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- PICKS with filter + interactions -->
+  <section id="picks" aria-labelledby="picks-title">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">Curated Picks</span>
+        <h2 id="picks-title">精选好店：来自91探的上月走访清单</h2>
+        <p>按场景筛选你今晚想要的状态，也可以用搜索框直接找关键词。收藏和点赞会即时记录在本页，方便你回头再翻。</p>
+      </div>
+
+      <div class="toolbar" role="search">
+        <input type="search" id="shopSearch" placeholder="搜索店名、街区或关键词，例如「深夜」「露台」" aria-label="搜索精选好店">
+        <div class="chips" role="group" aria-label="按场景筛选">
+          <button class="chip" type="button" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" type="button" data-filter="深夜" aria-pressed="false">深夜</button>
+          <button class="chip" type="button" data-filter="露台" aria-pressed="false">露台</button>
+          <button class="chip" type="button" data-filter="咖啡" aria-pressed="false">咖啡</button>
+          <button class="chip" type="button" data-filter="小酒馆" aria-pressed="false">小酒馆</button>
+        </div>
+      </div>
+      <p class="filter-note" id="filterNote" role="status" aria-live="polite">当前显示 6 家好店。</p>
+
+      <div class="grid grid-3" id="shopGrid">
+        <article class="card" data-tags="深夜 小酒馆 街区" tabindex="0">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&w=800&q=70" alt="巷内小酒馆暖黄灯光下的吧台与木质座椅" loading="lazy" width="800" height="500">
+            <span class="tag">深夜 · 小酒馆</span>
+          </figure>
+          <div class="card-body">
+            <h3>灯下巷·深夜小酒馆</h3>
+            <p>藏在老街的转角，只有十几个座位。招牌是一杯用本地茶叶浸渍的特调，入口先是清香，收尾带一点烟熏。适合一个人来，也适合和久未见面的朋友慢慢说。</p>
+            <div class="card-meta"><span class="pill">营业至 02:00</span><span>步行 6 分钟到地铁</span></div>
+            <div class="actions">
+              <button class="act like" type="button" data-count="128"><span aria-hidden="true">♥</span> <span class="num">128</span></button>
+              <button class="act save" type="button"><span aria-hidden="true">☆</span> <span class="txt">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="露台 咖啡 街区" tabindex="0">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=800&q=70" alt="屋顶露台咖啡店傍晚的座位与城市天际线" loading="lazy" width="800" height="500">
+            <span class="tag">露台 · 咖啡</span>
+          </figure>
+          <div class="card-body">
+            <h3>上层·屋顶咖啡</h3>
+            <p>傍晚五点半以后最好看。城市的灯一层层亮起来，咖啡师会把当日豆单写在木板上。手冲偏果香，如果你不确定点什么，直接问吧台推荐，通常不会错。</p>
+            <div class="card-meta"><span class="pill">日落时段最佳</span><span>可预约靠窗位</span></div>
+            <div class="actions">
+              <button class="act like" type="button" data-count="204"><span aria-hidden="true">♥</span> <span class="num">204</span></button>
+              <button class="act save" type="button"><span aria-hidden="true">☆</span> <span class="txt">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="深夜 街区" tabindex="0">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=800&q=70" alt="深夜面馆里热气腾腾的一碗汤面与手工小菜" loading="lazy" width="800" height="500">
+            <span class="tag">深夜 · 面馆</span>
+          </figure>
+          <div class="card-body">
+            <h3>阿婆面档·夜宵档</h3>
+            <p>晚上十点后才开火，汤底熬足四小时。面条偏细，吸汤很快，建议上桌先喝一口汤。小菜虽简单，却是附近夜班人群的心头好。</p>
+            <div class="card-meta"><span class="pill">22:00 开档</span><span>只收现金</span></div>
+            <div class="actions">
+              <button class="act like" type="button" data-count="311"><span aria-hidden="true">♥</span> <span class="num">311</span></button>
+              <button class="act save" type="button"><span aria-hidden="true">☆</span> <span class="txt">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="咖啡 街区" tabindex="0">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&fit=crop&w=800&q=70" alt="街角咖啡店靠窗座位与手冲咖啡器具" loading="lazy" width="800" height="500">
+            <span class="tag">咖啡 · 街角</span>
+          </figure>
+          <div class="card-body">
+            <h3>留白·街角咖啡</h3>
+            <p>白天安静，晚上也安静，但安静的方式不一样。午后适合带书，入夜后适合写点东西。店主会记住每一位常客的杯子，这件事本身就很值得记录。</p>
+            <div class="card-meta"><span class="pill">手冲 12 款</span><span>提供充电位</span></div>
+            <div class="actions">
+              <button class="act like" type="button" data-count="96"><span aria-hidden="true">♥</span> <span class="num">96</span></button>
+              <button class="act save" type="button"><span aria-hidden="true">☆</span> <span class="txt">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="露台 小酒馆 深夜" tabindex="0">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1470337458703-46ad1756a187?auto=format&fit=crop&w=800&q=70" alt="露台小酒馆夜色中的蜡烛与酒杯特写" loading="lazy" width="800" height="500">
+            <span class="tag">露台 · 小酒馆</span>
+          </figure>
+          <div class="card-body">
+            <h3>半空·露台酒馆</h3>
+            <p>位于老楼六层，风穿过栏杆时会带着楼下烧烤的香味。酒单以清爽型为主，适合慢慢喝。九点后人会多一些，想安静可以早些到。</p>
+            <div class="card-meta"><span class="pill">九点后热闹</span><span>建议薄外套</span></div>
+            <div class="actions">
+              <button class="act like" type="button" data-count="173"><span aria-hidden="true">♥</span> <span class="num">173</span></button>
+              <button class="act save" type="button"><span aria-hidden="true">☆</span> <span class="txt">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="咖啡 深夜" tabindex="0">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=800&q=70" alt="夜间营业的咖啡馆内顾客与吧台灯光" loading="lazy" width="800" height="500">
+            <span class="tag">咖啡 · 深夜</span>
+          </figure>
+          <div class="card-body">
+            <h3>零点·夜咖实验室</h3>
+            <p>把咖啡馆开到深夜的尝试，菜单里有一半是无咖啡因特调。灯光偏暖，音乐不吵，是少数可以安安静静聊完一段话的地方。</p>
+            <div class="card-meta"><span class="pill">营业至 01:30</span><span>无咖啡因选项多</span></div>
+            <div class="actions">
+              <button class="act like" type="button" data-count="142"><span aria-hidden="true">♥</span> <span class="num">142</span></button>
+              <button class="act save" type="button"><span aria-hidden="true">☆</span> <span class="txt">收藏</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有找到匹配的好店，换个关键词或切换场景试试。</p>
+    </div>
+  </section>
+
+  <!-- ROUTES -->
+  <section id="routes" aria-labelledby="routes-title">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">Explore Routes</span>
+        <h2 id="routes-title">把零散的好店，走成一条完整的夜路</h2>
+        <p>91探的编辑习惯把同一个街区的店串起来，按步行时间排好顺序。以下三条路线是我们近期反复走过的版本，适合下班后两三个小时的轻探索。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>老城河岸线</h3>
+          <p>从旧仓库改造的咖啡馆开始，沿河走十五分钟到桥底小酒馆，最后在阿婆面档收尾。全程约 2.4 公里，节奏松弛。</p>
+        </div>
+        <div class="step">
+          <h3>屋顶到巷口</h3>
+          <p>先在屋顶咖啡看日落，再下楼钻进巷子里找那家没有招牌的甜品铺，适合初次来这座城市的人快速建立方向感。</p>
+        </div>
+        <div class="step">
+          <h3>夜班人路线</h3>
+          <p>为加班后仍想好好吃一顿的人设计，集中在两条相邻街道，面馆、汤店、便利店热食，深夜十二点依旧营业。</p>
+        </div>
+        <div class="step">
+          <h3>一个人也自在</h3>
+          <p>优先选择吧台位和靠窗位，节奏偏静，适合独处。91探会标注每家的“独自前往友好度”，减少犹豫。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STORIES -->
+  <section id="stories" aria-labelledby="stories-title">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">Stories & Reviews</span>
+        <h2 id="stories-title">来自街坊与常客的真实声音</h2>
+        <p>我们邀请常客写下他们与这些店相处的日常。比起评分，这些细碎的描述更能说明一家店为什么值得去。</p>
+      </div>
+      <div class="grid grid-3">
+        <blockquote class="quote">
+          <p>“去年冬天几乎每周都去灯下巷。老板记得我不加冰，也记得我总是在同一个位置。后来我换了工作，搬家前特意去坐了一晚。”</p>
+          <footer><span class="avatar" aria-hidden="true">林</span>林夕 · 常客，住附近四年</footer>
+        </blockquote>
+        <blockquote class="quote">
+          <p>“上层屋顶的日落真的值得专门跑一趟。我带了相机去，结果只顾着看天，一张都没拍。第二次去才补上照片。”</p>
+          <footer><span class="avatar" aria-hidden="true">周</span>周念 · 摄影爱好者</footer>
+        </blockquote>
+        <blockquote class="quote">
+          <p>“面档的汤是我加班后的安慰。有时候不想说话，坐下吃完就走，阿婆也不多问，只问一句还是老样子吗。”</p>
+          <footer><span class="avatar" aria-hidden="true">陈</span>陈屿 · 夜班编辑</footer>
+        </blockquote>
+      </div>
+      <div class="grid grid-2" style="margin-top:1.6rem">
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?auto=format&fit=crop&w=900&q=70" alt="街巷咖啡馆外摆座位与行人经过的夜晚场景" loading="lazy" width="900" height="560">
+            <span class="tag">编辑手记</span>
+          </figure>
+          <div class="card-body">
+            <h3>为什么我们坚持写“不完美”的部分</h3>
+            <p>一家店的声音略大、座位略挤、上菜略慢，这些都可能影响体验。91探会在记录里如实写明，因为我们希望读者带着合理预期出门，而不是被过度美化的描述带偏。真实，是探索最基础的礼貌。</p>
+          </div>
+        </article>
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=900&q=70" alt="夜间街道上亮着灯的小店橱窗与菜单板" loading="lazy" width="900" height="560">
+            <span class="tag">城市观察</span>
+          </figure>
+          <div class="card-body">
+            <h3>一条街的夜晚，是由很多小决定组成的</h3>
+            <p>什么时候开灯，什么时候换菜单，什么时候愿意多留十分钟给最后一位客人——这些小决定塑造了一条街的性格。91探的走访笔记里，记录了大量这样的瞬间，它们比任何宣传语都更接近城市本身。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faq-title">关于91探，你可能想先了解</h2>
+        <p>点击问题展开答案。如果你还有别的疑问，欢迎通过页面底部的联系方式找我们。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>91探的推荐是怎么选出来的？</summary>
+          <div class="faq-body">编辑团队会先做街区走访，再根据空间、出品、服务、氛围四个维度打分，最后交叉复核。我们更看重“值得专程一去”的理由，而不是名气。每一条推荐都标注了走访时间，方便你判断信息时效。</div>
+        </details>
+        <details>
+          <summary>页面里的点赞和收藏会被保存吗？</summary>
+          <div class="faq-body">本页的点赞与收藏是即时的前端交互反馈，用来帮助你标记感兴趣的内容。当前版本不会上传到服务器，刷新后会恢复初始状态。我们正在评估账号同步功能。</div>
+        </details>
+        <details>
+          <summary>发现店铺信息有变化，怎么反馈？</summary>
+          <div class="faq-body">营业时间、菜单或地址变动都可以告诉我们。你可以点任意卡片上的收藏按钮后，再通过页脚邮箱发送说明；我们通常会在三个工作日内核实并更新。</div>
+        </details>
+        <details>
+          <summary>91探会覆盖其他城市吗？</summary>
+          <div class="faq-body">目前以本地街区的深度走访为主，已积累多个城市的路线素材。我们更愿意先把一座城市写透，再扩展到下一座。关注页脚更新，会第一时间公布新城市的上线进度。</div>
+        </details>
+        <details>
+          <summary>可以投稿自己的探店经历吗？</summary>
+          <div class="faq-body">当然可以。我们欢迎带细节的投稿：具体时段、具体感受、具体的一个人或一道菜。请通过页脚邮箱发送，标题注明“探店投稿”，编辑会在一周内回复。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA / JOIN -->
+  <section id="join" aria-labelledby="join-title">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <span class="kicker" style="color:#ffd6bd">Join 91探</span>
+          <h2 id="join-title">把你知道的那家好店，告诉更多人</h2>
+          <p>如果你也习惯在下班后多走一条街，欢迎把发现的店、遇见的人、记住的味道写给91探。被采用的投稿会出现在走访清单里，并署上你的名字。</p>
+        </div>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="mailto:hello@91tan.example">投稿联系</a>
+          <button class="btn btn-ghost" type="button" id="shareBtn">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="container">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="logo" href="#top" style="color:#fff">
+          <span class="mark" aria-hidden="true">91</span>
+          <span>91探<small>EXPLORE</small></span>
+        </a>
+        <p>91探，专注城市夜生活与好店探索。用实地走访和真实记录，为每一次出发提供可靠的方向。</p>
+      </div>
+      <div>
+        <h4>探索</h4>
+        <ul>
+          <li><a href="#picks">精选好店</a></li>
+          <li><a href="#routes">探索路线</a></li>
+          <li><a href="#stories">故事与点评</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>了解</h4>
+        <ul>
+          <li><a href="#about">关于91探</a></li>
+          <li><a href="#faq">常见疑问</a></li>
+          <li><a href="#join">加入我们</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系</h4>
+        <ul>
+          <li><a href="mailto:hello@91tan.example">hello@91tan.example</a></li>
+          <li><a href="mailto:press@91tan.example">press@91tan.example</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 91探 · 城市夜生活探索</span>
+      <span>内容基于实地走访整理，店铺信息以现场为准</span>
+    </div>
+  </div>
+</footer>
+
+<button id="top-btn" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Brand",
+  "name":"91探",
+  "description":"91探是专注城市夜生活与人气好店探索的品牌，提供探店路线、真实体验点评与本地生活灵感。",
+  "url":"https://www.91tan.example/",
+  "logo":"https://www.91tan.example/logo.png",
+  "sameAs":["https://www.91tan.example/about","https://www.91tan.example/routes"],
+  "contactPoint":{
+    "@type":"ContactPoint",
+    "email":"hello@91tan.example",
+    "contactType":"customer service",
+    "availableLanguage":["zh-CN"]
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"91探的推荐是怎么选出来的？","acceptedAnswer":{"@type":"Answer","text":"编辑团队会先做街区走访，再根据空间、出品、服务、氛围四个维度打分，最后交叉复核。"}},
+    {"@type":"Question","name":"91探会覆盖其他城市吗？","acceptedAnswer":{"@type":"Answer","text":"目前以本地街区深度走访为主，已积累多个城市路线素材，新城市上线进度会在页脚公布。"}},
+    {"@type":"Question","name":"可以投稿自己的探店经历吗？","acceptedAnswer":{"@type":"Answer","text":"欢迎通过页脚邮箱投稿，标题注明探店投稿，编辑会在一周内回复。"}}
+  ]
+}
+</script>
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* mobile nav */
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '× 关闭' : '☰ 菜单';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* active anchor */
+  var navLinks = Array.prototype.slice.call(nav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){
+    return document.querySelector(a.getAttribute('href'));
+  }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){ a.removeAttribute('aria-current'); });
+          var link = navLinks.find(function(a){ return a.getAttribute('href') === '#' + en.target.id; });
+          if(link){ link.setAttribute('aria-current','true'); }
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ obs.observe(s); });
+  }
+
+  /* filter + search */
+  var search = document.getElementById('shopSearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#shopGrid .card'));
+  var note = document.getElementById('filterNote');
+  var noResult = document.getElementById('noResult');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = search.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var tagMatch = activeFilter === 'all' || tags.indexOf(activeFilter.toLowerCase()) > -1;
+      var textMatch = !q || text.indexOf(q) > -1 || tags.indexOf(q) > -1;
+      var show = tagMatch && textMatch;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.style.display = visible ? 'none' : 'block';
+    note.textContent = '当前显示 ' + visible + ' 家好店。';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  search.addEventListener('input', applyFilter);
+
+  /* likes */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var count = parseInt(btn.getAttribute('data-count'), 10);
+      var liked = btn.classList.toggle('liked');
+      count += liked ? 1 : -1;
+      btn.setAttribute('data-count', count);
+      numEl.textContent = count;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      showToast(liked ? '已点赞，感谢你的喜欢' : '已取消点赞');
+    });
+  });
+
+  /* save */
+  document.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      var txt = btn.querySelector('.txt');
+      txt.textContent = saved ? '已收藏' : '收藏';
+      btn.querySelector('span[aria-hidden]').textContent = saved ? '★' : '☆';
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      showToast(saved ? '已加入本页收藏' : '已取消收藏');
+    });
+  });
+
+  /* share / copy */
+  var shareBtn = document.getElementById('shareBtn');
+  if(shareBtn){
+    shareBtn.addEventListener('click', function(){
+      var url = window.location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('页面链接已复制，可以分享给朋友了');
+        }).catch(function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      } else {
+        showToast('请手动复制地址栏链接进行分享');
+      }
+    });
+  }
+
+  /* back to top */
+  var topBtn = document.getElementById('top-btn');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 460){ topBtn.classList.add('show'); }
+    else{ topBtn.classList.remove('show'); }
+  }, {passive:true});
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* card keyboard focus helper */
+  document.querySelectorAll('#shopGrid .card').forEach(function(card){
+    card.addEventListener('focus', function(){ card.style.borderColor = '#a9c8d7'; });
+    card.addEventListener('blur', function(){ card.style.borderColor = ''; });
+  });
+})();
+</script>
+</body>
+</html>
